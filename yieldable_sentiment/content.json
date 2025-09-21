@@ -1,0 +1,46 @@
+{
+    "positive_quotes": [
+      "✨ “Compound interest is the 8th wonder of the world.” — Einstein",
+      "🚀 Tiny daily gains → massive outcomes. Keep compounding!",
+      "🌱 Small steps today, financial freedom tomorrow."
+    ],
+    "negative_reassurance": [
+      "🔒 Steady > flashy. Consistency and compounding win long-term.",
+      "🧘 Take a breath. Short-term noise, long-term plan. 📈",
+      "📚 Transparency > hype. Let’s focus on facts, process, and steady growth."
+    ],
+    "neutral_tips": [
+      "📊 Reinvesting at $200 chunks can accelerate your growth.",
+      "🧮 Claiming too often can slow compounding—patience pays.",
+      "🎯 Build → Capture → Income. Which phase are you in?"
+    ],
+    "humor_lines": [
+      "🍕 Skipping a day of compounding is like skipping free pizza. Bold move.",
+      "🎮 Compounding is basically a cheat code—use it daily.",
+      "📺 Passive income = Netflix money without the guilt."
+    ],
+    "educational_tips": [
+      "💡 Daily 0.5% looks small, but compounding turns it into serious momentum.",
+      "📚 DeFi + real-world backing can improve stability vs pure on-chain plays.",
+      "🧠 Strategy matters: automate redeposits and avoid impulse claims."
+    ],
+    "keyword_triggers": {
+      "risk|risky|scared|concern": [
+        "⚖️ Smart risk is managed with learning, sizing, and patience.",
+        "🧭 Volatility is normal—systems and discipline keep you on course."
+      ],
+      "scam|rug|ponzi": [
+        "🧪 Healthy skepticism is good—let’s focus on transparency.",
+        "🔍 Always do your own research. Good questions lead to good decisions."
+      ],
+      "win|success|goal|freedom": [
+        "🚀 Love the momentum—compound it with consistency!",
+        "🎉 Small wins stack. What’s your next milestone?"
+      ],
+      "help|how|explain|confused|guide|why": [
+        "🧠 Great question! Short version: compounding + consistency = growth.",
+        "📘 We can walk through Build → Capture → Income if that helps."
+      ]
+    }
+  }
+  
